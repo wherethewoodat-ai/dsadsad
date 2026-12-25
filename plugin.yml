@@ -1,0 +1,13 @@
+name: AccessoriesPlugin
+version: 1.0.0
+main: com.example.accessories.AccessoriesPlugin
+api-version: '1.21'
+author: You
+description: Custom 8-slot Accessories GUI for Paper 1.21.4
+commands:
+  accessories:
+    description: Opens the Accessories menu.
+    aliases: [acc, trinkets]
+  giveaccessory:
+    description: Gives yourself a sample accessory item.
+    permission: accessories.admin
